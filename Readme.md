@@ -1,0 +1,1 @@
+# SQL practice and notes: learning Oracle first, then PostgreSQL
