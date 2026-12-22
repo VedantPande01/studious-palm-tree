@@ -1,0 +1,22 @@
+-- Create the database
+CREATE DATABASE startersql;
+
+-- Switch to it
+USE startersql;
+
+-- Create the users table
+-- Data types: INT, VARCHAR, ENUM, DATE, TIMESTAMP
+-- Constraints: AUTO_INCREMENT PRIMARY KEY, NOT NULL, UNIQUE, DEFAULT CURRENT_TIMESTAMP
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    gender ENUM('Male', 'Female', 'Other'),
+    date_of_birth DATE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+-- To view the table we created 
+SELECT * FROM users;
+
+-- Drop the database (uncomment when you actually want to delete it)
+-- DROP DATABASE startersql;
