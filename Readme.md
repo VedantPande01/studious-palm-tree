@@ -6,13 +6,29 @@ A personal learning repository documenting my journey through SQL, Database Mana
 
 | Technology | Learning Purpose | Status |
 |---|---|---|
-| SQLite | SQL fundamentals and practice | 🟡 Learning |
+|MySQL   |SQL Fundamentals and practice  | 📝 Learning|
+| SQLite | CS50 SQL course | ⏸️ Paused |
 | Oracle Database 26ai | DBA, architecture and performance tuning | 🔜 Next |
 | PostgreSQL | Advanced SQL and enterprise projects | 📌 Planned |
 
 ## 📚 Learning Roadmap
 
-### 1. SQLite – SQL Fundamentals
+### 1. SQLite – CS50 SQL course 
+**Environment CS50 Codespaces**
+
+- Week 0 — Querying: SELECT, WHERE, LIMIT, ordering, aggregate functions. ⁠
+- Week 1 — Relating: relationships, ER diagrams, primary/foreign keys, joins, set operations. ⁠
+- Week 2 — Designing: schemas, normalization, data types, constraints, altering tables. ⁠
+- Week 3 — Writing: inserting records, CSV imports, updating and deleting data, triggers.
+- Week 4 — Viewing: views, CTEs, partitioning, securing databases. ⁠
+- Week 5 — Optimizing: indexes, query plans, transactions, ACID properties.
+- Week 6 — Scaling: MySQL, PostgreSQL, stored procedures, replication, sharding, SQL injection prevention.
+
+**Status:** Currently ⏸️ Paused
+
+### 3. MySQL - SQL Fundamentals
+**Environment MySQL**
+
 - Basic SQL syntax
 - Database and table creation
 - CRUD operations
@@ -20,7 +36,7 @@ A personal learning repository documenting my journey through SQL, Database Mana
 - Aggregate functions
 - Joins and subqueries
 
-**Status:** Currently Learning
+**Status:** Currently learning
 
 ### 2. Oracle Database 26ai – Database Administration
 **Environment:** Oracle Database 26ai running through Podman.
@@ -101,6 +117,9 @@ SQL-Learning/
 │   ├── notes/
 │   ├── basic-queries/
 │   └── practice/
+├── MySQL/
+│   ├── basic-queries/
+│   └── practise
 │
 ├── Oracle-26ai/
 │   ├── architecture/
