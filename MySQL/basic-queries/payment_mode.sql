@@ -1,10 +1,10 @@
-QUES: For the given table, find the total payment according to each payment method.
-
-
+-- Create a new database named payment_method
 CREATE DATABASE payment_method;
 
+-- Switch the active session to payment_method
 USE payment_method;
 
+-- Create the payment table with customer_id as primary key and NOT NULL columns
 CREATE TABLE payment(
 customer_id INT PRIMARY KEY,
 customer_name VARCHAR(10) NOT NULL,
@@ -12,48 +12,21 @@ mode VARCHAR(13) NOT NULL,
 city VARCHAR(10) NOT NULL
 );
 
-
+-- List tables in the current database
 SHOW TABLES;
 
-
-+--------------------------+
-| Tables_in_payment_method |
-+--------------------------+
-| payment                  |
-+--------------------------+
-
+-- Insert one payment row in positional column order
 INSERT INTO payment VALUES  (101, 'Oliva', "Net-Banking", "Portland");
 
+-- Insert four additional payment rows in positional column order
 INSERT INTO payment VALUES 
 (107, 'Ava', "Credit Card", "Boston"),
 (108, 'Laucas', "Credit Card", "Nashiville"),
 (109, 'Isabella', "Debit Card", "Boston"),
 (110, 'Jakson', "Net-Banking", "Minneapoli");
 
-
+-- Select all columns and rows from payment
 SELECT * FROM payment;
 
-+-------------+---------------+-------------+------------+
-| customer_id | customer_name | mode        | city       |
-+-------------+---------------+-------------+------------+
-|         101 | Oliva         | Net-Banking | Portland   |
-|         102 | Ethan         | Credit Card | Miami      |
-|         103 | Maya          | Net-Banking | Seattle    |
-|         104 | Liam          | Net-Banking | Denver     |
-|         105 | Sophia        | Debit Card  | Miami      |
-|         106 | Caleb         | Debit Card  | Pheonix    |
-|         107 | Ava           | Credit Card | Boston     |
-|         108 | Laucas        | Credit Card | Nashiville |
-|         109 | Isabella      | Debit Card  | Boston     |
-|         110 | Jakson        | Net-Banking | Minneapoli |
-+-------------+---------------+-------------+------------+
-
+-- Group rows by mode and count non-null customer_name entries per mode
 SELECT mode, COUNT(customer_name) FROM payment GROUP BY mode;
-
-+-------------+----------------------+
-| mode        | COUNT(customer_name) |
-+-------------+----------------------+
-| Net-Banking |                    4 |
-| Credit Card |                    3 |
-| Debit Card  |                    3 |
-+-------------+----------------------+

@@ -1,12 +1,10 @@
--- Create the database
+-- Create a new database named startersql
 CREATE DATABASE startersql;
 
--- Switch to it
+-- Switch the active session to startersql
 USE startersql;
 
--- Create the users table
--- Data types: INT, VARCHAR, ENUM, DATE, TIMESTAMP
--- Constraints: AUTO_INCREMENT PRIMARY KEY, NOT NULL, UNIQUE, DEFAULT CURRENT_TIMESTAMP
+-- Create the users table with auto-increment primary key, unique email, ENUM gender, date, and timestamp default
 CREATE TABLE users (
     id INT AUTO_INCREMENT PRIMARY KEY,
     name VARCHAR(100) NOT NULL,
@@ -15,26 +13,26 @@ CREATE TABLE users (
     date_of_birth DATE,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
--- To view the table we created 
+
+-- Select all columns and rows from users
 SELECT * FROM users;
 
--- Drop the database (uncomment when you actually want to delete it)
+-- Delete the startersql database and all its objects (commented out to prevent accidental deletion)
 -- DROP DATABASE startersql;
 
-
--- To insert the values into table
+-- Insert one row into users in positional column order
 INSERT INTO users VALUES (1, "Vedant", "vedantpande01@goofle.com",'Male', 2004-2-29);
 
--- To see how many database we have on MySQL
+-- List all databases visible to the current MySQL user
 SHOW DATABASES;
 
--- To see only your own databases
+-- List databases excluding MySQL's built-in system schemas
 SHOW DATABASES WHERE `Database` NOT IN ('information_schema','mysql','performance_schema','sys');
 
--- To see the which database we are currently working 
+-- Return the name of the currently selected database
 SELECT DATABASE(); 
 
--- To count how many you created
+-- Count databases in INFORMATION_SCHEMA excluding built-in system schemas
 SELECT COUNT(*) AS user_dbs
 FROM information_schema.SCHEMATA
 WHERE SCHEMA_NAME NOT IN ('information_schema','mysql','performance_schema','sys');
