@@ -24,7 +24,7 @@ A personal learning repository documenting my journey through SQL, Database Mana
 - Week 5 — Optimizing: indexes, query plans, transactions, ACID properties.
 - Week 6 — Scaling: MySQL, PostgreSQL, stored procedures, replication, sharding, SQL injection prevention.
 
-**Status:** Currently ⏸️ Paused
+**Status:** Currently Paused
 
 ### 3. MySQL - SQL Fundamentals
 **Environment MySQL**
